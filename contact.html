@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – Roast & Toast</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="pictures/logo.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Ga naar inhoud</a>
+
+  <header class="site-header">
+    <nav class="main-nav" aria-label="Hoofdnavigatie">
+      <a href="index.html" class="logo" aria-label="Roast & Toast – Home">
+        <img src="pictures/logo.png" alt="Roast & Toast logo" />
+      </a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="contact card">
+      <h1>Contact</h1>
+      <p>Heb je een vraag of wil je reserveren? Neem gerust contact met ons op.</p>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h2>Contactgegevens</h2>
+
+          <p>
+            <strong>Adres</strong><br />
+            Hoofdstraat 123<br />
+            1234 AB Rotterdam
+          </p>
+
+          <p>
+            <strong>Telefoon</strong><br />
+            <a href="tel:+31101234567">010 123 45 67</a>
+          </p>
+
+          <p>
+            <strong>E-mail</strong><br />
+            <a href="mailto:info@roasttoast.nl">info@roasttoast.nl</a>
+          </p>
+
+          <p>
+            <a class="maps-link"
+               href="https://www.google.com/maps?q=Hoofdstraat+123+1234+AB+Rotterdam"
+               target="_blank" rel="noopener">
+              Open in Google Maps
+            </a>
+          </p>
+        </div>
+
+        <div class="map-wrapper" aria-label="Kaartlocatie">
+          <iframe
+            title="Roast & Toast op Google Maps"
+            src="https://www.google.com/maps?q=Hoofdstraat+123+1234+AB+Rotterdam&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Roast &amp; Toast – Alle rechten voorbehouden.</p>
+  </footer>
+</body>
+</html>
